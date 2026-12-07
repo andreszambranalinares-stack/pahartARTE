@@ -8,6 +8,11 @@ Plataforma web para que estudiantes de arte y artistas emergentes de Jerez muest
 
 > **Estado: fase de análisis y diseño.** El repositorio contiene el diseño de la base de datos y de la interfaz. Todavía no hay código de la aplicación; el desarrollo está previsto entre enero y abril de 2027.
 
+## Documentación
+
+- [Anteproyecto](documentacion/anteproyecto.pdf) (16/10/2026)
+- [Documento de diseño de la solución y arquitectura](documentacion/documento-de-diseno.pdf) (07/12/2026)
+
 ## Cómo se ve
 
 <img src="diseno/capturas/inicio.png" alt="Inicio en escritorio" width="100%">
@@ -80,6 +85,7 @@ Copiar `.env.example` como `.env` y sustituir los valores de ejemplo (servidor, 
 
 ```text
 pahartARTE/
+├── documentacion/             Anteproyecto y documento de diseño
 ├── bd/
 │   ├── schema.sql             Esquema de MySQL
 │   └── modelo_de_datos.png    Diagrama entidad-relación
