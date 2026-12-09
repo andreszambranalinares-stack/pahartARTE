@@ -6,7 +6,7 @@
 
 Plataforma web para que estudiantes de arte y artistas emergentes de Jerez muestren su porfolio y vendan sus obras a precio fijo o en subasta. Proyecto intermodular de 2.º de Desarrollo de Aplicaciones Multiplataforma.
 
-> **Estado: fase de análisis y diseño.** El repositorio contiene el diseño de la base de datos y de la interfaz. Todavía no hay código de la aplicación; el desarrollo está previsto entre enero y abril de 2027.
+> Estado: fase de análisis y diseño. El repositorio contiene el diseño de la base de datos y de la interfaz. Todavía no hay código de la aplicación; el desarrollo está previsto entre enero y abril de 2027.
 
 ## Documentación
 
